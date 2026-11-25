@@ -47,6 +47,7 @@ export const ROUTES = {
   home: '/',
   about: '/about',
   bigtech: '/bigtech',
+  blog: '/blog',
   careers: '/careers',
   contact: '/contact',
   enterprise: '/enterprise',

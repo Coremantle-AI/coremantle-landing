@@ -10,6 +10,7 @@ export const PRIMARY_NAV = [
     ],
   },
   { label: 'Process', href: ROUTES.process },
+  { label: 'Blog', href: ROUTES.blog },
   {
     label: 'Company',
     items: [
