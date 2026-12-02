@@ -59,7 +59,7 @@ export default function AboutPage() {
           lede={
             <>
               AI has advanced rapidly, but billions of people remain underrepresented in the data it learns from.{' '}
-              <strong>Coremantle exists to close that gap</strong> by building high-quality, representative data infrastructure across
+              <strong>Coremantle exists to close that gap</strong> by building high‑quality, representative data infrastructure across
               languages, cultures and contexts.
             </>
           }
@@ -80,7 +80,7 @@ export default function AboutPage() {
                   From speech to the full spectrum of <em>AI.</em>
                 </>
               }
-              lede="We’re starting with speech, then expanding into text, visual, multimodal, and physical AI — wherever better data can make intelligence work better in the real world."
+              lede="We’re starting with speech, then expanding into text, visual, multimodal, and physical AI - wherever better data can make intelligence work better in the real world."
             />
           </Wrap>
         </div>

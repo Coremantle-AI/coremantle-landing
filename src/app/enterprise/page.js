@@ -33,7 +33,7 @@ export default function EnterprisePage() {
       <Hero id="top">
         <SectionIntro
           as="h1"
-          eyebrow="Training-ready data intelligence for enterprise"
+          eyebrow="Training‑ready data intelligence for enterprise"
           title={
             <>
               Your AI is only as ready as its <em>training data.</em>
@@ -41,7 +41,7 @@ export default function EnterprisePage() {
           }
           lede={
             <>
-              Coremantle delivers <strong>production-grade training data</strong> designed to improve model performance, reduce errors,
+              Coremantle delivers <strong>production‑grade training data</strong> designed to improve model performance, reduce errors,
               and accelerate the path from experimentation to deployment.
             </>
           }
@@ -83,7 +83,7 @@ export default function EnterprisePage() {
               }
               lede={
                 <>
-                  Using real natural conversational data, we turn weak model performance into production-ready accuracy.
+                  Using real natural conversational data, we turn weak model performance into production‑ready accuracy.
                   <br />
                   In our benchmark, accuracy improved from <strong>23% to 91%</strong> with just <strong>500 hours</strong> of customer
                   call data.
@@ -103,18 +103,18 @@ export default function EnterprisePage() {
                   We engineered quality into <em>every layer.</em>
                 </>
               }
-              lede="From compliant sourcing to a tech-first platform and a curated community of native experts, every layer is designed to eliminate error before it reaches the model."
+              lede="From compliant sourcing to a tech‑first platform and a curated community of native experts, every layer is designed to eliminate error before it reaches the model."
             />
           </Wrap>
           <QualityScrub
-            label="The quality pyramid delivers model-ready data into your production stack"
-            chapterOne={<PyramidChapter labels={pyramidLabels('—')} />}
+            label="The quality pyramid delivers model‑ready data into your production stack"
+            chapterOne={<PyramidChapter labels={pyramidLabels('-')} />}
             chapterTwoSeg={['.58', '16']}
             chapterTwo={
               <ProductionStackChapter
                 final={
                   <>
-                    The result is verified, <em>model-ready data</em> built for production AI.
+                    The result is verified, <em>model‑ready data</em> built for production AI.
                   </>
                 }
                 actions={[
@@ -161,7 +161,7 @@ export default function EnterprisePage() {
               Choose how you want to <em>build.</em>
             </>
           }
-          lede="Get training-ready data and let us build the agentic solution, or take the data and build it your way."
+          lede="Get training‑ready data and let us build the agentic solution, or take the data and build it your way."
           actions={[
             { label: 'Choose your build path', href: mailto('Choose our build path'), variant: 'primary', contactForm: true },
           ]}

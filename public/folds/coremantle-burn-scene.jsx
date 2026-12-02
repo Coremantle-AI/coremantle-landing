@@ -190,7 +190,7 @@
         {/* closing caption */}
         <div style={{ position: 'absolute', left: m ? 40 : 0, right: m ? 40 : 0, bottom: m ? 44 : 72, textAlign: 'center', ...capIn }}>
           <span style={{ font: `600 ${m ? 28 : 32}px ${SANS}` }}>Teams discover bad outcomes </span>
-          <span style={{ font: `600 ${m ? 28 : 32}px ${SANS}`, color: ACCENT }}>after training runs — not before.</span>
+          <span style={{ font: `600 ${m ? 28 : 32}px ${SANS}`, color: ACCENT }}>after training runs - not before.</span>
         </div>
       </div>
     );

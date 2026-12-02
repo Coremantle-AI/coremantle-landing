@@ -79,7 +79,7 @@ export default function PyramidChapter({ labels }) {
 
 /** Tier copy, top tier first. `dash` is the page's punctuation style. */
 export const pyramidLabels = (dash = '-') => [
-  { s: '.28', n: '04', title: 'Model-ready output', body: 'Every dataset verified, certified, and benchmarked before delivery.' },
+  { s: '.28', n: '04', title: 'Model‑ready output', body: 'Every dataset verified, certified, and benchmarked before delivery.' },
   {
     s: '.20',
     n: '03',
@@ -89,13 +89,13 @@ export const pyramidLabels = (dash = '-') => [
   {
     s: '.12',
     n: '02',
-    title: 'Tech-first platform',
+    title: 'Tech‑first platform',
     body: '75% of the pipeline is already automated versus ~30% industry standard, including quality enforcement built directly into every stage.',
   },
   {
     s: '-.08',
     n: '01',
     title: 'Raw data sourcing',
-    body: `100% of raw data sources are guaranteed to increase model performance ${dash} clear sourcing, filtration before ingestion, DPDP-compliant consent.`,
+    body: `100% of raw data sources are guaranteed to increase model performance ${dash} clear sourcing, filtration before ingestion, DPDP‑compliant consent.`,
   },
 ];

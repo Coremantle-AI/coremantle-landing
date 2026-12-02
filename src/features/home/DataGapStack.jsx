@@ -11,7 +11,7 @@ const CARDS = [
         82% of the world is <em>underrepresented</em> in AI&rsquo;s training data
       </>
     ),
-    body: 'Roughly 90% of the training data behind current generative AI systems is English, while only 18% of the world’s population speaks it. This leaves the majority of the world largely under-served.',
+    body: 'Roughly 90% of the training data behind current generative AI systems is English, while only 18% of the world’s population speaks it. This leaves the majority of the world largely under‑served.',
     fold: { scene: 'Coremantle Representation.dc.html', label: '8.2× underrepresented' },
   },
   {
@@ -20,10 +20,10 @@ const CARDS = [
     chip: '02 · Trainability',
     title: (
       <>
-        Scarce data is only the first problem. <em>Training-ready data is the real need.</em>
+        Scarce data is only the first problem. <em>Training‑ready data is the real need.</em>
       </>
     ),
-    body: 'What little data exists still needs heavy processing before a model can learn from it. Noise, PII, cross-talk and invalid speech must be removed, while code-switching, transcription, timestamps, dialect and context are accurately captured. Until then, it is raw data, not training-ready data.',
+    body: 'What little data exists still needs heavy processing before a model can learn from it. Noise, PII, cross‑talk and invalid speech must be removed, while code‑switching, transcription, timestamps, dialect and context are accurately captured. Until then, it is raw data, not training‑ready data.',
     fold: { scene: 'Coremantle Trainable.dc.html', label: 'Raw ≠ training-ready' },
   },
   {
@@ -31,7 +31,7 @@ const CARDS = [
     modifier: 'complexity',
     chip: '03 · Complexity',
     title: 'AI needs to understand language as people use it.',
-    body: 'Across languages, dialects, accents, code-switching, and domain-specific vocabulary, every combination creates a new data problem. The complexity multiplies fast.',
+    body: 'Across languages, dialects, accents, code‑switching, and domain‑specific vocabulary, every combination creates a new data problem. The complexity multiplies fast.',
     fold: { scene: 'Coremantle Complexity Flow.dc.html', label: 'Language complexity', seamIn: '0.7' },
   },
 ];
@@ -63,8 +63,8 @@ export default function DataGapStack() {
         <div className="stack-spacer" aria-hidden="true" />
       </div>
       <p className="sources">
-        Sources: AI4Bharat ASR · Google Research, Language ID in the Wild · Ethnologue · Census of India 2011. The ~2,000-hour
-        model-ready stage is illustrative.
+        Sources: AI4Bharat ASR · Google Research, Language ID in the Wild · Ethnologue · Census of India 2011. The ~2,000‑hour
+        model‑ready stage is illustrative.
       </p>
     </Wrap>
   );

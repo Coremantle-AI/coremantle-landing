@@ -24,9 +24,9 @@ const win = (s, e) => (e == null ? { '--s': s } : { '--s': s, '--e': e });
 const STAGES = [
   { s: '-.05', e: '.14', head: '100 HRS RAW DATA', figure: <RawStreamFigure />, className: 'pl-cell--stream' },
   { s: '-.05', e: '.14', icon: <SourcingIcon />, head: '01 · PRECISION SOURCING', figure: <SourcingFigure /> },
-  { s: '.14', e: '.26', icon: <QualityControlIcon />, head: '02 · TECH-ENFORCED QC', figure: <QualityControlFigure /> },
+  { s: '.14', e: '.26', icon: <QualityControlIcon />, head: '02 · TECH‑ENFORCED QC', figure: <QualityControlFigure /> },
   { s: '.26', e: '.38', icon: <CommunityIcon />, head: '03 · EXPERT COMMUNITY', figure: <CommunityFigure /> },
-  { s: '.38', e: '.49', head: '04 · MODEL-READY DATA', figure: <ModelReadyFigure />, className: 'pl-cell--gem', apex: true },
+  { s: '.38', e: '.49', head: '04 · MODEL‑READY DATA', figure: <ModelReadyFigure />, className: 'pl-cell--gem', apex: true },
 ];
 
 const COPY = [
@@ -37,7 +37,7 @@ const COPY = [
     title: 'The hardest data to find. The right data to train on.',
     points: [
       ['Filter before ingestion', ' so junk never enters the pipeline.'],
-      ['Source the hardest data', ' across dialects, accents, code-mix and real-world speech.'],
+      ['Source the hardest data', ' across dialects, accents, code‑mix and real‑world speech.'],
       ['Built to the model need', ' by language, geography, domain and use case.'],
       ['More trainable yield', ' with less rejection, rework and waste.'],
     ],
@@ -45,12 +45,12 @@ const COPY = [
   {
     s: '.14',
     e: '.26',
-    eyebrow: '02 · Tech-enforced QC',
-    title: 'The tech layer that makes quality non-negotiable.',
+    eyebrow: '02 · Tech‑enforced QC',
+    title: 'The tech layer that makes quality non‑negotiable.',
     points: [
-      ['Guidelines enforced in-platform', ' so quality does not depend on individual judgement alone.'],
+      ['Guidelines enforced in‑platform', ' so quality does not depend on individual judgement alone.'],
       ['Automated QC at every step', ' catches formatting, tagging, duplication and other preventable errors early.'],
-      ['Native tooling', ' handles code-mix, language-specific input and real-world speech complexity.'],
+      ['Native tooling', ' handles code‑mix, language‑specific input and real‑world speech complexity.'],
       ['2x throughput per annotator', ' by removing repetitive human error before expert review.'],
     ],
   },
@@ -61,7 +61,7 @@ const COPY = [
     title: 'Our community of qualified linguistic workforce.',
     points: [
       ['Entry is earned', ' through training, assessment and qualification.'],
-      ['Native linguistic depth', ' captures dialects, accents, code-mix and cultural context.'],
+      ['Native linguistic depth', ' captures dialects, accents, code‑mix and cultural context.'],
       ['Top performers become QC', ' so proven experts protect output quality.'],
       ['Performance compounds quality', ' through individual measurement, feedback and tiered progression.'],
     ],
@@ -73,7 +73,7 @@ const COPY = [
     title: 'Ready for training. Built for production.',
     points: [
       ['Plug straight into training', ' with verified, structured data.'],
-      ['9.4% WER', ' on our 500-hour benchmark.'],
+      ['9.4% WER', ' on our 500‑hour benchmark.'],
       [
         '>95% quality.',
         <>
@@ -87,7 +87,7 @@ const COPY = [
 ];
 
 const CHIPS = [
-  { s: '.81', tag: 'B1', label: 'Model-ready data' },
+  { s: '.81', tag: 'B1', label: 'Model‑ready data' },
   { s: '.835', tag: 'B2', label: 'Annotate & verify' },
   { s: '.86', tag: 'B3', label: 'Train custom model' },
   { s: '.885', tag: 'B4', label: 'Custom ASR · SLM · TTS' },
@@ -184,7 +184,7 @@ function ActivationChapter() {
   return (
     <>
       <p className="qs2-kicker" {...segProps('.69')}>
-        Chapter 02 — <em>Activate · Train · Deploy</em>
+        Chapter 02 - <em>Activate · Train · Deploy</em>
       </p>
       <div className="qs2-row">
         <div className="qs2-card" {...segProps('.705')}>
@@ -203,14 +203,14 @@ function ActivationChapter() {
       </div>
       <div className="qs2-mid">
         <span className="qs2-drop" {...segProps('.77')}>
-          model-ready data ↓
+          model‑ready data ↓
         </span>
       </div>
       <div className="qs2-platform" {...segProps('.69')}>
         <div className="qs2-plat-head">
           <PrismSlot />
           Coremantle data intelligence layer
-          <span className="qs2-from">← from chapter 01 · model-ready data</span>
+          <span className="qs2-from">← from chapter 01 · model‑ready data</span>
         </div>
         <div className="qs2-chips">
           {CHIPS.map(chip => (
@@ -222,7 +222,7 @@ function ActivationChapter() {
         </div>
       </div>
       <p className="qs2-final" {...segProps('.895', '16')}>
-        Verified data flows straight into your training stack — <em>from model-ready data to production AI.</em>
+        Verified data flows straight into your training stack - <em>from model‑ready data to production AI.</em>
       </p>
       <div className="qs2-stats" {...segProps('.915', '16')}>
         {STATS.map(stat => (

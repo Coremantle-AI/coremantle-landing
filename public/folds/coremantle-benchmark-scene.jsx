@@ -41,8 +41,8 @@
   // top-to-bottom: ours first as the headline result, the field in the middle,
   // off-the-shelf Whisper last as the floor
   const ROWS = [
-    { label: 'Whisper + CoreMantle · 500h', pct: 90.6, kind: 'ours' },
-    { label: 'Whisper + CoreMantle · 250h', pct: 85.6, kind: 'ours' },
+    { label: 'Whisper + Coremantle · 500h', pct: 90.6, kind: 'ours' },
+    { label: 'Whisper + Coremantle · 250h', pct: 85.6, kind: 'ours' },
     { label: 'Global STT Provider', pct: 80.9 },
     { label: 'Indian Foundation Lab 1', pct: 72.7 },
     { label: 'Indian Foundation Lab 2', pct: 65.6 },

@@ -38,8 +38,8 @@ export default function BigTechPage() {
             </>
           }
           lede={[
-            'Most data providers optimise for volume, but poor-quality data wastes compute and weakens model performance.',
-            'Coremantle combines contextual data, technology-enforced quality, and expert intelligence to help models learn more from every cycle.',
+            'Most data providers optimise for volume, but poor‑quality data wastes compute and weakens model performance.',
+            'Coremantle combines contextual data, technology‑enforced quality, and expert intelligence to help models learn more from every cycle.',
           ]}
         />
         <ActionRow reveal>
@@ -76,7 +76,7 @@ export default function BigTechPage() {
                 So we built the data layer models can trust <em>before training.</em>
               </>
             }
-            lede="Consent-first. Quality-engineered from source to model-ready output. Built to understand linguistic complexity before your GPUs ever see the data."
+            lede="Consent‑first. Quality‑engineered from source to model‑ready output. Built to understand linguistic complexity before your GPUs ever see the data."
           />
           <Pillars />
           <MetricBand />
@@ -89,7 +89,7 @@ export default function BigTechPage() {
             eyebrow="Proven against the field"
             title={
               <>
-                And we beat every major speech-to-text engine <em>while at it.</em>
+                And we beat every major speech‑to‑text engine <em>while at it.</em>
               </>
             }
           />
@@ -123,7 +123,7 @@ export default function BigTechPage() {
                 Built for continuous <em>improvement.</em>
               </>
             }
-            lede="CoreMantle supplies the training, alignment, evaluation, and refresh data your models need at every stage. Not a one-time dataset. A continuously evolving data infrastructure for continuously evolving models."
+            lede="Coremantle supplies the training, alignment, evaluation, and refresh data your models need at every stage. Not a one-time dataset. A continuously evolving data infrastructure for continuously evolving models."
           />
         </Wrap>
         <FlywheelScrub />

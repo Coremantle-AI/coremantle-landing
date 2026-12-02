@@ -48,7 +48,14 @@ export default function HomePage() {
               Filling the data intelligence <em>void</em> for AI.
             </>
           }
-          lede="Coremantle builds the high-quality, consented, and model-ready data infrastructure AI needs to understand underserved languages. It captures the complexity of dialects, accents, code-switching, and real-world context that conventional data pipelines miss."
+          lede={
+            <>
+              Coremantle builds the high‑quality, consented, and model‑ready data infrastructure AI needs to understand underserved
+              languages. It captures the complexity of dialects, accents,{' '}
+              <span style={{ whiteSpace: 'nowrap' }}>code-switching</span>, and real‑world context that conventional data pipelines
+              miss.
+            </>
+          }
         />
         <ActionRow reveal>
           <Button href={SAMPLE_DATA} variant="primary" contactForm>
@@ -114,21 +121,21 @@ export default function HomePage() {
             }
             lede={
               <>
-                Coremantle turns raw data into <strong>verified, model-ready intelligence</strong>, with quality engineered into every
+                Coremantle turns raw data into <strong>verified, model‑ready intelligence</strong>, with quality engineered into every
                 step from sourcing to production.
               </>
             }
           />
         </Wrap>
         <QualityScrub
-          label="The quality pyramid delivers model-ready data into your production stack"
+          label="The quality pyramid delivers model‑ready data into your production stack"
           chapterOne={<PyramidChapter labels={pyramidLabels('-')} />}
           chapterTwoSeg={['.58', '16']}
           chapterTwo={
             <ProductionStackChapter
               final={
                 <>
-                  See how Coremantle turns raw data into <em>model-ready intelligence.</em>
+                  See how Coremantle turns raw data into <em>model‑ready intelligence.</em>
                 </>
               }
               actions={[

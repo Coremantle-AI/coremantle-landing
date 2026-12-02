@@ -30,7 +30,7 @@ const hash2 = (x, y) => {
 
 
 /* ------------------------------------------------------------------ *
- * scene 1 — the speech waveform                                       *
+ * scene 1 - the speech waveform                                       *
  * ------------------------------------------------------------------ */
 
 // syllables as [centre, width, height]: a plausible utterance envelope
@@ -74,7 +74,7 @@ const waveform = (W, H, m) => {
 };
 
 /* ------------------------------------------------------------------ *
- * scene 2 — the words                                                 *
+ * scene 2 - the words                                                 *
  * ------------------------------------------------------------------ */
 
 // sample any 2d drawing onto the dot grid: the scenes that come from
@@ -164,7 +164,7 @@ const words = (W, H, m) => {
 };
 
 /* ------------------------------------------------------------------ *
- * scene 3 — the landscape                                             *
+ * scene 3 - the landscape                                             *
  * ------------------------------------------------------------------ */
 
 // [centre, half-width, height] in box units; the skyline is the max of them
@@ -191,7 +191,7 @@ const mountain = (W, H, m) => {
   // gives the massif its depth
   const foreline = u => ridgeAt(FORE, u, 0.02);
 
-  // tone, not presence, carries the shading — the massif stays solid and
+  // tone, not presence, carries the shading - the massif stays solid and
   // the dot radius does the work, the way a halftone plate does
   const lumAt = (u, v) => {
     const back = skyline(u), fore = foreline(u);
@@ -222,7 +222,7 @@ const mountain = (W, H, m) => {
 };
 
 /* ------------------------------------------------------------------ *
- * scene 4 — the robot                                                 *
+ * scene 4 - the robot                                                 *
  * ------------------------------------------------------------------ */
 
 // Sampled from the supplied scene reference after masking away the HUD,
@@ -697,7 +697,7 @@ const svgMarkup = (W, H, m) => {
   ).join('');
 
   const ICONS = [
-    // eye, aperture, arm — one per modality, in the reference's line weight
+    // eye, aperture, arm - one per modality, in the reference's line weight
     'M-11 0c4-6 18-6 22 0c-4 6-18 6-22 0M0 -3.4a3.4 3.4 0 1 0 .1 0',
     'M0 -11a11 11 0 1 0 .1 0M0 -11L4 -1M9.5 5.5L-1 3.5M-9.5 5.5L-3 -3',
     'M-11 8h7M-4 8v-6l7-4M3 -2l7 3M10 1l1 -6',
@@ -774,7 +774,7 @@ export function mountHorizon(card) {
     const A = clouds[k], B = clouds[k + 1];
     const n = A.length;
     // the waveform keeps breathing through its dwell so the scene isn't dead
-    // while the reader sits on it — still scroll-driven, never on a clock.
+    // while the reader sits on it - still scroll-driven, never on a clock.
     // It tapers to nothing before the next morph, or the field would snap
     // back to the composed cloud the morph reads from.
     const holding = k === 0 && t > 0.995;
@@ -787,7 +787,7 @@ export function mountHorizon(card) {
 
     for (let i = 0; i < n; i++) {
       const a = A[i], b = B[i];
-      // stagger by index — the clouds are x-sorted, so the morph sweeps
+      // stagger by index - the clouds are x-sorted, so the morph sweeps
       // across the field instead of every dot leaving at once
       const ti = easeInOut(clamp01((t - (i / n) * SWEEP) / (1 - SWEEP)));
       let x = lerp(a.x, b.x, ti), y = lerp(a.y, b.y, ti);

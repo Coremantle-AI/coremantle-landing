@@ -22,22 +22,22 @@ const DATA_SAMPLES = mailto('Coremantle data samples');
 const ADVANTAGES = [
   { value: 'Lower', label: 'Compute & GPU spend', body: 'No cycles wasted training on data that never should have been in the set.' },
   { value: 'Fewer', label: 'Model hallucinations', body: 'Clean source data means fewer errors baked into the model from day one.' },
-  { value: 'Faster', label: 'Path to production', body: 'Every batch is model-ready, not a starting point for more cleanup.' },
+  { value: 'Faster', label: 'Path to production', body: 'Every batch is model‑ready, not a starting point for more cleanup.' },
 ];
 
 const GRADES = [
   {
     tag: 'Frontier grade',
     title: 'Ready for production AI',
-    body: 'For big tech, sovereign AI and voice AI builders. Code-mixing, diarization, timestamps, sentiment and precise labels, all included.',
-    chips: ['Code-mixing', 'Diarization', 'Timestamps', 'Sentiment'],
+    body: 'For big tech, sovereign AI and voice AI builders. Code‑mixing, diarization, timestamps, sentiment and precise labels, all included.',
+    chips: ['Code‑mixing', 'Diarization', 'Timestamps', 'Sentiment'],
   },
   {
     tag: 'Specialist grade',
     accent: true,
     title: 'Tuned to your vertical',
-    body: 'Everything in Frontier grade, reviewed by a subject-matter expert in your domain — healthcare, legal, finance or beyond.',
-    chips: ['SME-reviewed', 'Domain-specific', 'Semantic enrichment'],
+    body: 'Everything in Frontier grade, reviewed by a subject‑matter expert in your domain - healthcare, legal, finance or beyond.',
+    chips: ['SME‑reviewed', 'Domain‑specific', 'Semantic enrichment'],
   },
 ];
 
@@ -51,13 +51,13 @@ export default function ProcessPage() {
           eyebrow="How Coremantle works"
           title={
             <>
-              Gold standard data intelligence, with <em>market-leading accuracy.</em>
+              Gold standard data intelligence, with <em>market‑leading accuracy.</em>
             </>
           }
           lede={
             <>
               Coremantle puts technology at the centre of data operations, turning sourcing, annotation and human expertise into one
-              quality-controlled system. We delivered 9.4% WER, <strong>50% more accurate than the nearest benchmarked competitor.</strong>
+              quality‑controlled system. We delivered 9.4% WER, <strong>50% more accurate than the nearest benchmarked competitor.</strong>
             </>
           }
         />
@@ -77,7 +77,7 @@ export default function ProcessPage() {
             eyebrow="How we ensure quality"
             title={
               <>
-                Higher-quality data. More efficient training. <em>Better-performing models.</em>
+                Higher‑quality data. More efficient training. <em>Better‑performing models.</em>
               </>
             }
           />
@@ -92,7 +92,7 @@ export default function ProcessPage() {
             eyebrow="Why it pays off"
             title={
               <>
-                The downstream advantage of <em>model-ready data.</em>
+                The downstream advantage of <em>model‑ready data.</em>
               </>
             }
           />

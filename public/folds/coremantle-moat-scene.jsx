@@ -139,7 +139,7 @@
           {/* coremantle panel */}
           <div style={{ position: 'absolute', left: M_PANEL.x, top: M_RY, width: M_PANEL.w, height: M_PANEL.h, borderRadius: 24, border: `1px solid ${LAVENDER}55`, background: GLASS, boxSizing: 'border-box', boxShadow: `0 0 40px rgba(139,147,232,0.08)`, ...rPanel }}>
             <div style={{ position: 'absolute', left: 36, top: 28, display: 'flex', alignItems: 'center', gap: 14, font: `600 31px ${SANS}`, color: LAVENDER }}>
-              <span style={{ font: `500 26px ${MONO}` }}>&#10003;</span> CoreMantle
+              <span style={{ font: `500 26px ${MONO}` }}>&#10003;</span> Coremantle
             </div>
           </div>
           {T > CUES.CoreMantle ? <PanelCards P={RP} at={CUES.CoreMantle} T={T} c={LAVENDER} tick={true} py={M_RY} sw={600} s={SZ_M} /> : null}
@@ -160,7 +160,7 @@
         </div>
         <div style={{ position: 'absolute', left: R.x, top: PANEL_Y, width: R.w, height: PANEL_H, borderRadius: 24, border: `1px solid ${LAVENDER}55`, background: GLASS, boxSizing: 'border-box', boxShadow: `0 0 40px rgba(139,147,232,0.08)`, ...rPanel }}>
           <div style={{ position: 'absolute', left: 40, top: 34, display: 'flex', alignItems: 'center', gap: 14, font: `600 34px ${SANS}`, color: LAVENDER }}>
-            <span style={{ font: `500 29px ${MONO}` }}>&#10003;</span> CoreMantle
+            <span style={{ font: `500 29px ${MONO}` }}>&#10003;</span> Coremantle
           </div>
         </div>
         {T > CUES.Legacy ? <PanelCards P={L} at={CUES.Legacy} T={T} c={RED} tick={false} py={PANEL_Y + 8} sw={1620} s={SZ_L} /> : null}

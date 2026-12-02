@@ -131,7 +131,7 @@
     text-transform: uppercase;
   }
   /* scenes fade in only once landing.js has parked them on their composed
-     first frame — never a hard swap or a flash of a stale playhead */
+     first frame - never a hard swap or a flash of a stale playhead */
   .fold iframe {
     position: relative;
     z-index: 1;
@@ -465,7 +465,7 @@
   }
   /* chapter 02 carries live links: keep the invisible layer out of pointer and
      tab order until landing.js flags it live. it re-states the flywheel as a
-     loop — a new release raises new data needs, the continuous data layer closes
+     loop - a new release raises new data needs, the continuous data layer closes
      them, and the refreshed data feeds the next release */
   .qs2 {
     position: absolute;
@@ -641,7 +641,7 @@
     opacity: 0;
   }
   /* static shadow + composited opacity pulse (an animated blur radius repaints
-     per frame); three breaths then rest — the platform glow owns the arrival */
+     per frame); three breaths then rest - the platform glow owns the arrival */
   .is-landed .qs2-slot svg {
     opacity: 1;
     transform: scale(1);
@@ -748,7 +748,7 @@
     background: rgba(var(--bg-rgb),.45);
     color: rgba(var(--ink-rgb),calc(.45 + .55 * var(--t)));
   }
-  /* the glow scrubs by opacity on a fixed-blur shadow — a blur radius driven
+  /* the glow scrubs by opacity on a fixed-blur shadow - a blur radius driven
      by --t repaints the chip every scroll frame */
   .qs2-chip::before {
     content: '';
@@ -951,7 +951,7 @@
     }
   }
   /* Short phones: the pinned quality stage is one 100svh screen with overflow
-     hidden — compress chapter 02 so the closing line and CTA never clip */
+     hidden - compress chapter 02 so the closing line and CTA never clip */
   @media (max-width: 820px) and (max-height: 820px) {
     .qs2 {
       padding-top: 66px;

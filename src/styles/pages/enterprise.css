@@ -468,7 +468,7 @@
     -webkit-mask-image: linear-gradient(to bottom,#000 72%,transparent);
     mask-image: linear-gradient(to bottom,#000 72%,transparent);
   }
-  /* this nav restyle lands after the mobile block, so re-drop the mask there —
+  /* this nav restyle lands after the mobile block, so re-drop the mask there -
      the fade-to-transparent mask painted the open hamburger dropdown invisible */
   @media (max-width: 820px) {
     .site-nav {
@@ -545,7 +545,7 @@
     color: rgba(var(--ink-rgb),.3);
   }
   /* scenes fade in only once landing.js has parked them on their composed
-     first frame — never a hard swap or a flash of a stale playhead */
+     first frame - never a hard swap or a flash of a stale playhead */
   .fold iframe {
     background: transparent;
     opacity: 0;
@@ -992,7 +992,7 @@
     opacity: 0;
   }
   /* static shadow + composited opacity pulse (an animated blur radius repaints
-     per frame); three breaths then rest — the platform glow owns the arrival */
+     per frame); three breaths then rest - the platform glow owns the arrival */
   .is-landed .qs2-slot svg {
     opacity: 1;
     transform: scale(1);
@@ -1017,7 +1017,7 @@
     background: rgba(var(--bg-rgb),.45);
     color: rgba(var(--ink-rgb),calc(.4 + .6 * var(--t)));
   }
-  /* the glow scrubs by opacity on a fixed-blur shadow — a blur radius driven
+  /* the glow scrubs by opacity on a fixed-blur shadow - a blur radius driven
      by --t repaints the chip every scroll frame */
   .qs2-chip::before {
     content: '';
@@ -1161,7 +1161,7 @@
     }
   }
   /* Short phones: the pinned quality stage is one 100svh screen with overflow
-     hidden — compress chapter 02 so the closing line and CTA never clip */
+     hidden - compress chapter 02 so the closing line and CTA never clip */
   @media (max-width: 820px) and (max-height: 820px) {
     .qs2 {
       padding-top: 66px;
@@ -1333,7 +1333,7 @@
     border-radius: 18px;
   }
   /* The hero scene draws through an SVG foreignObject, where an ancestor
-     filter is silently ignored — a backdrop-filter overlay between the scene
+     filter is silently ignored - a backdrop-filter overlay between the scene
      (below) and the poster/cue (z 10/20) inverts its paint instead. */
   html[data-theme=light] & .scroll-scrub-stage::after {
     content: '';

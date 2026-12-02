@@ -8,7 +8,7 @@
 .hz-track{position:relative;height:400svh;margin-top:clamp(40px,5vw,68px)}
 .hz-sticky{position:sticky;top:0;display:flex;align-items:center;min-height:100svh}
 /* the portrait stage still fills most of a phone screen, so it stays pinned
-   — but four scenes at desktop pacing is a long thumb-scroll, so the track
+   - but four scenes at desktop pacing is a long thumb-scroll, so the track
    is shorter and each scene arrives sooner */
 @media (max-width:820px){
   .hz-track{height:300svh}

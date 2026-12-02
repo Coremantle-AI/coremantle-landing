@@ -7,7 +7,7 @@ import QualityScrub, { PrismApex, PrismSlot, segProps } from '@/components/scrub
 
 const STAGES = [
   { s: '-.08', n: '01', label: 'SOURCE', title: 'Source', body: 'Real world. Real languages.', cx: 260, cy: 80 },
-  { s: '.115', n: '02', label: 'TRAIN', title: 'Train', body: 'High-quality data for stronger models.', cx: 416, cy: 170 },
+  { s: '.115', n: '02', label: 'TRAIN', title: 'Train', body: 'High‑quality data for stronger models.', cx: 416, cy: 170 },
   { s: '.18', n: '03', label: 'ALIGN', title: 'Align', body: 'Human feedback and safety at scale.', cx: 416, cy: 350 },
   { s: '.245', n: '04', label: 'EVALUATE', title: 'Evaluate', body: 'Measure what matters. Find what’s missing.', cx: 260, cy: 440 },
   { s: '.31', n: '05', label: 'IMPROVE', title: 'Improve', body: 'Close gaps. Reduce errors. Improve performance.', cx: 104, cy: 350 },
@@ -33,7 +33,7 @@ const NEEDS = [
 
 const STEPS = [
   { s: '.70', icon: 'search', title: 'Identify gaps', body: 'Detect what’s missing as requirements change.' },
-  { s: '.73', icon: 'globe', title: 'Source', body: 'Find real-world data across languages, domains, and contexts.' },
+  { s: '.73', icon: 'globe', title: 'Source', body: 'Find real‑world data across languages, domains, and contexts.' },
   { s: '.76', icon: 'check', title: 'Build & verify', body: 'Curate, label, and validate data for quality, safety, and signal.' },
   { s: '.79', icon: 'refresh', title: 'Refresh data', body: 'Continuously expand coverage as the model evolves.' },
 ];

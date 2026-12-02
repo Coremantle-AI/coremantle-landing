@@ -177,7 +177,7 @@
   }
   /* scene folds match the index #reach/#horizon rhythm: the intro (eyebrow +
      heading + lede) opens the fold and the pinned scene follows in the same
-     fold — the section's own height keeps neighbouring folds off screen */
+     fold - the section's own height keeps neighbouring folds off screen */
   .fold-head {
     padding: clamp(80px,8vw,120px) 24px 0;
   }

@@ -42,9 +42,9 @@
   const MODEL = { x: 1420, y: 400, w: 430, h: 290 }; // takes the vendors' spot once they fade
 
   const SOURCES = [
-    { title: 'Contact centre', sub: 'calls · BFSI · support' },
-    { title: 'Field audio', sub: 'logistics · agri · retail' },
-    { title: 'Archives', sub: 'IVR · docs · recordings' },
+    { title: 'Contact centre', sub: 'support & sales calls' },
+    { title: 'Field audio', sub: 'logistics & agri recordings' },
+    { title: 'Archives', sub: 'IVR logs & documents' },
   ];
   const TAGS = ['hi-IN', 'S1', 'intent', 'ta-IN', 'entity', 'S2', 'bn-IN', 'PII✓'];
   const FRAGS = ['▂▅▃▇', 'wav_04', '▅▂▆▁', '0x3f2', '····', '▃▇▄▂', 'wav_11', '▆▁▅▃'];
@@ -146,15 +146,15 @@
             {SOURCES.map((s, i) => (
               <Card key={i} x={MSRC.xs[i]} y={MSRC.y} w={MSRC.w} h={MSRC.h} T={T} at={CUES.Status + i * 0.14}>
                 <div style={{ font: `600 22px ${SANS}` }}>{s.title}</div>
-                <div style={{ font: `400 13px ${MONO}`, opacity: 0.55 }}>{s.sub}</div>
+                <div style={{ font: `400 15px ${MONO}`, opacity: 0.55 }}>{s.sub}</div>
               </Card>
             ))}
 
             {/* the status quo: generic API vendors */}
             <div style={{ position: 'absolute', left: MVEND.x, top: MVEND.y - 36, font: `400 16px ${MONO}`, letterSpacing: '0.14em', opacity: 0.45 * statusOn * (1 - bypDim * 0.6) }}>TODAY</div>
             <Card x={MVEND.x} y={MVEND.y} w={MVEND.w} h={MVEND.h} T={T} at={CUES.Status + 0.3} dim={bypDim}>
-              <div style={{ font: `600 23px ${SANS}` }}>Generic APIs <span style={{ font: `400 15px ${MONO}`, opacity: 0.55, marginLeft: 8 }}>ASR · LLM · TTS</span></div>
-              <div style={{ font: `400 14px ${MONO}`, opacity: 0.4 }}>Deepgram · Gemini · ElevenLabs</div>
+              <div style={{ font: `600 23px ${SANS}` }}>Generic APIs <span style={{ font: `400 16px ${MONO}`, opacity: 0.55, marginLeft: 8 }}>ASR · LLM · TTS</span></div>
+              <div style={{ font: `400 15px ${MONO}`, opacity: 0.4 }}>Deepgram · Gemini · ElevenLabs</div>
             </Card>
             <div style={{
               position: 'absolute', left: MVEND.x, top: MVEND.y + MVEND.h + 12, width: MVEND.w, boxSizing: 'border-box',
@@ -186,9 +186,9 @@
             }}>
               <div style={{ position: 'absolute', left: 24, top: 18, font: `600 22px ${SANS}` }}>
                 coremantle<span style={{ color: ACCENT }}>.</span>
-                <span style={{ font: `400 13px ${MONO}`, opacity: 0.5, marginLeft: 10, letterSpacing: '0.1em' }}>DATA INTELLIGENCE LAYER</span>
+                <span style={{ font: `400 14px ${MONO}`, opacity: 0.5, marginLeft: 10, letterSpacing: '0.1em' }}>DATA INTELLIGENCE LAYER</span>
               </div>
-              <div style={{ position: 'absolute', right: 24, top: 52, textAlign: 'right', font: `500 15px ${MONO}`, color: LAV, opacity: statK }}>
+              <div style={{ position: 'absolute', right: 24, top: 52, textAlign: 'right', font: `500 16px ${MONO}`, color: LAV, opacity: statK }}>
                 <span>dataset quality &gt;{Math.round(lerp(80, 95, statK))}%</span>
                 <span style={{ opacity: 0.75, marginLeft: 14 }}>WER &lt;{Math.round(lerp(24, 10, statK))}%</span>
               </div>
@@ -202,7 +202,7 @@
                   background: g.c, borderRadius: 2, boxShadow: `0 0 18px ${g.c}`, opacity: 0.9,
                 }} />
                 <div style={{
-                  position: 'absolute', left: MPANEL.x + 28, top: MGY[i] - 26, font: `500 14px ${MONO}`, letterSpacing: '0.16em', color: g.c, opacity: gateK[i],
+                  position: 'absolute', left: MPANEL.x + 28, top: MGY[i] - 26, font: `500 15px ${MONO}`, letterSpacing: '0.16em', color: g.c, opacity: gateK[i],
                 }}>{g.label}</div>
               </div>
             ))}
@@ -214,7 +214,7 @@
               opacity: MOTION.draw(T, CUES.Refine + 1.0, 0.5),
             }}>
               <div style={{ font: `500 17px ${MONO}`, color: RED }}>✗ noisy clips caught before training · {rejN.toLocaleString('en-US')}</div>
-              <div style={{ font: `400 14px ${MONO}`, color: RED, opacity: 0.65, marginTop: 4 }}>rejected here, not after the GPU bill</div>
+              <div style={{ font: `400 15px ${MONO}`, color: RED, opacity: 0.65, marginTop: 4 }}>rejected here, not after the GPU bill</div>
             </div>
 
             {/* main-path particles */}

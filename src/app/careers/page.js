@@ -26,12 +26,12 @@ const ROLES = [
   {
     area: 'Engineering',
     title: 'Data & ML infrastructure',
-    body: 'Pipelines, annotation tooling, and platform work that turns raw speech and text into model-ready datasets.',
+    body: 'Pipelines, annotation tooling, and platform work that turns raw speech and text into model‑ready datasets.',
   },
   {
     area: 'Linguistics',
     title: 'Language & quality',
-    body: 'Native experts across languages, dialects, and domains - defining what "correct" means and enforcing it.',
+    body: 'Native experts across languages, dialects, and domains - defining what ‘correct’ means and enforcing it.',
   },
   {
     area: 'Community',
@@ -77,7 +77,7 @@ export default function CareersPage() {
               Help build the data <em>AI is missing.</em>
             </>
           }
-          lede="We're a small team building the training data behind the world's under-served languages - and we're always looking for people who care about this problem as much as we do. We don't do long job descriptions; we look at what you'd bring."
+          lede="We're a small team building the training data behind the world's under‑served languages - and we're always looking for people who care about this problem as much as we do. We don't do long job descriptions; we look at what you'd bring."
         />
       </Hero>
 

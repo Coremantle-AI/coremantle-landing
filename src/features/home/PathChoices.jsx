@@ -13,7 +13,7 @@ const PATHS = [
   {
     eyebrow: 'Enterprise',
     title: 'AI for your business',
-    body: 'For companies building, fine-tuning or owning AI for their business.',
+    body: 'For companies building, fine‑tuning or owning AI for their business.',
     cta: { label: 'Explore Enterprise', href: ROUTES.enterprise },
   },
 ];

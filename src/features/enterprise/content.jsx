@@ -2,7 +2,7 @@
 
 export const ENTERPRISE_PROBLEMS = [
   {
-    title: 'Your data exists. It just isn’t AI-ready.',
+    title: 'Your data exists. It just isn’t AI‑ready.',
     body: 'Enterprise data is scattered across calls, chats, documents, and systems, often noisy, unstructured, and missing the context AI needs.',
     fold: {
       scene: 'Enterprise Data Readiness.html',
@@ -20,7 +20,7 @@ export const ENTERPRISE_PROBLEMS = [
   },
   {
     title: 'Domain complexity gets lost.',
-    body: 'Accents, code-switching, industry terminology, customer intent, and edge cases are what make enterprise data difficult to prepare well.',
+    body: 'Accents, code‑switching, industry terminology, customer intent, and edge cases are what make enterprise data difficult to prepare well.',
     fold: {
       scene: 'Enterprise Conversation.html',
       label: 'One conversation. Many layers.',
@@ -49,6 +49,6 @@ export const INDUSTRIES = [
   { tag: '02 / HEALTH', title: 'Healthcare', body: 'Build language models that understand clinical context, patient speech, and regional variation.' },
   { tag: '03 / LEGAL', title: 'Legal', body: 'Prepare AI for complex legal language, domain vocabulary, and multilingual documentation.' },
   { tag: '04 / COMMERCE', title: 'eCommerce', body: 'Improve search, support, and conversational AI across the languages customers actually use.' },
-  { tag: '05 / LOGISTICS', title: 'Logistics', body: 'Train voice and agentic systems for high-volume, multilingual operations in the real world.' },
-  { tag: '06 / AGRI', title: 'AgriTech', body: 'Make AI understand farmers across regional languages, dialects, and agriculture-specific vocabulary.' },
+  { tag: '05 / LOGISTICS', title: 'Logistics', body: 'Train voice and agentic systems for high‑volume, multilingual operations in the real world.' },
+  { tag: '06 / AGRI', title: 'AgriTech', body: 'Make AI understand farmers across regional languages, dialects, and agriculture‑specific vocabulary.' },
 ];

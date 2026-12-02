@@ -18,22 +18,22 @@ export default function TeamSection({ surface = false }) {
           eyebrow="The team"
           title={
             <>
-              They built the language layer that others <em>overlooked.</em>
+              We built the language layer that others <em>overlooked.</em>
             </>
           }
-          lede="Now they are building the data layer for the next billion AI users"
+          lede="Now we are building the data layer for the next billion AI users"
         />
         <div className="team-layout">
           <div className="story" data-reveal="">
             <p>
-              The team behind Coremantle also built Reverie Languages Technologies, pioneering language technology for indian
+              The team behind Coremantle also built Reverie Language Technologies, pioneering language technology for Indian
               languages.
             </p>
             <p>
-              At Reverie, they saw the problem firsthand: <strong>poor data meant higher errors, wasted compute, weaker models.</strong>
+              At Reverie, we saw the problem firsthand: <strong>poor data meant higher errors, wasted compute, weaker models.</strong>
             </p>
             <p>
-              After Reverie&rsquo;s acquisition, they came back to solve it at the source.{' '}
+              After Reverie&rsquo;s acquisition, we came back to solve it at the source.{' '}
               <strong>Coremantle is that missing layer.</strong>
             </p>
             <Button href={mailto('Coremantle sample data')} variant="primary" contactForm>

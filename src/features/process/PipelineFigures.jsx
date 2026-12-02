@@ -206,7 +206,7 @@ export function ModelReadyFigure() {
         cx={110}
         items={[
           [58, 104, 'DIALECT ✓'],
-          [54, 112, 'CODE-MIX ✓'],
+          [54, 112, 'CODE‑MIX ✓'],
           [56, 108, 'CONTEXT ✓'],
           [32, 156, 'SPEAKER NUANCE ✓'],
         ]}
@@ -220,7 +220,7 @@ export function ModelReadyFigure() {
           [274, 112, 'STRUCTURED'],
           [282, 96, 'VERIFIED'],
           [276, 108, 'TRAINABLE'],
-          [276, 108, 'HIGH-YIELD'],
+          [276, 108, 'HIGH‑YIELD'],
         ]}
       />
     </svg>

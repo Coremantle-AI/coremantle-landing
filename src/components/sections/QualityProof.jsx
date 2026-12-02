@@ -2,16 +2,16 @@
 // pillars and the four-up metric band.
 
 export const QUALITY_PILLARS = [
-  'Consent-first and compliant sourcing',
+  'Consent‑first and compliant sourcing',
   'Quality engineered upstream',
-  'Certified model-ready output',
+  'Certified model‑ready output',
 ];
 
 export const QUALITY_METRICS = [
   { value: '>95%', label: 'Dataset quality' },
   { value: '<5%', label: 'Word error rate' },
   { value: '>65%', label: 'Automated QC' },
-  { value: 'Certified', label: 'Model-readiness certification' },
+  { value: 'Certified', label: 'Model‑readiness certification' },
 ];
 
 export function Pillars({ items = QUALITY_PILLARS }) {

@@ -18,10 +18,10 @@ export default function PrivacyNotice() {
     <div className="legal-body">
       <LegalSection n="01" title="Purpose">
         <p>
-          Coremantle AI Private Limited (“Coremantle,” “we,” “us,” or “our”) provides AI data annotation, dataset creation, and Indian-language data services. We are committed to protecting the privacy and personal data of our customers, employees, job applicants, contributors, business partners, website visitors, and other stakeholders. This Privacy Notice explains how we collect, use, store, disclose, and protect personal data, in accordance with the Digital Personal Data Protection Act, 2023 and the DPDP Rules, 2025 (“DPDPA”) as our primary applicable law, and the EU General Data Protection Regulation (“GDPR”) where relevant to our international stakeholders.
+          Coremantle AI Private Limited (“Coremantle,” “we,” “us,” or “our”) provides AI data annotation, dataset creation, and Indian‑language data services. We are committed to protecting the privacy and personal data of our customers, employees, job applicants, contributors, business partners, website visitors, and other stakeholders. This Privacy Notice explains how we collect, use, store, disclose, and protect personal data, in accordance with the Digital Personal Data Protection Act, 2023 and the DPDP Rules, 2025 (“DPDPA”) as our primary applicable law, and the EU General Data Protection Regulation (“GDPR”) where relevant to our international stakeholders.
         </p>
         <p>
-          Where Coremantle processes personal data on behalf of a client under a signed Data Processing Agreement — for example, annotation datasets a client supplies to us — Coremantle acts as a Data Processor, and that engagement is governed by the client’s own instructions and privacy notice, not this document.
+          Where Coremantle processes personal data on behalf of a client under a signed Data Processing Agreement (for example, annotation datasets a client supplies to us), Coremantle acts as a Data Processor, and that engagement is governed by the client’s own instructions and privacy notice, not this document.
         </p>
       </LegalSection>
       <LegalSection n="02" title="Scope">
@@ -50,7 +50,7 @@ export default function PrivacyNotice() {
         <ul>
           <li>Personal identification details, employee ID, date of birth, contact information</li>
           <li>Educational qualifications and employment history</li>
-          <li>Background verification information and government-issued identification</li>
+          <li>Background verification information and government‑issued identification</li>
           <li>Bank account, salary, payroll, and tax information</li>
           <li>Attendance, performance review, and training records</li>
           <li>Emergency contacts and, where required by law, medical information</li>
@@ -77,7 +77,7 @@ export default function PrivacyNotice() {
       </LegalSection>
       <LegalSection n="04" title="How We Collect Information">
         <p>
-          We collect personal data through direct interactions, website forms, email communications, employment applications, recruitment agencies, business contracts, cookies, analytics tools, security systems, publicly available sources, and third-party service providers.
+          We collect personal data through direct interactions, website forms, email communications, employment applications, recruitment agencies, business contracts, cookies, analytics tools, security systems, publicly available sources, and third‑party service providers.
         </p>
       </LegalSection>
       <LegalSection n="05" title="Purpose of Processing">
@@ -111,7 +111,7 @@ export default function PrivacyNotice() {
       </LegalSection>
       <LegalSection n="07" title="Cookies">
         <p>
-          Our website uses cookies and similar technologies to maintain website functionality, remember user preferences, analyze website traffic, improve user experience, support security, and measure marketing effectiveness. You may control cookies through your browser settings; disabling certain cookies may affect website functionality. Where required by applicable law, we present a cookie consent banner and activate non-essential analytics only after consent.
+          Our website uses cookies and similar technologies to maintain website functionality, remember user preferences, analyze website traffic, improve user experience, support security, and measure marketing effectiveness. You may control cookies through your browser settings; disabling certain cookies may affect website functionality. Where required by applicable law, we present a cookie consent banner and activate non‑essential analytics only after consent.
         </p>
       </LegalSection>
       <LegalSection n="08" title="Sharing of Personal Information">
@@ -121,12 +121,12 @@ export default function PrivacyNotice() {
       </LegalSection>
       <LegalSection n="09" title="International Transfers">
         <p>
-          Coremantle primarily stores and processes personal data within India. Where personal data is transferred outside the country of collection — for example, to certain analytics, email, or language-processing providers — we implement appropriate contractual and technical safeguards in accordance with applicable data protection laws. For security reasons, specific data-centre locations and provider names are not published here; this information can be made available under a signed confidentiality or Data Processing Agreement. If you are located in the EEA, we transfer personal data outside the EEA only where an adequate safeguard, such as Standard Contractual Clauses or an adequacy decision, is in place.
+          Coremantle primarily stores and processes personal data within India. Where personal data is transferred outside the country of collection, for example to certain analytics, email, or language‑processing providers, we implement appropriate contractual and technical safeguards in accordance with applicable data protection laws. For security reasons, specific data-centre locations and provider names are not published here; this information can be made available under a signed confidentiality or Data Processing Agreement. If you are located in the EEA, we transfer personal data outside the EEA only where an adequate safeguard, such as Standard Contractual Clauses or an adequacy decision, is in place.
         </p>
       </LegalSection>
       <LegalSection n="10" title="Information Security">
         <p>
-          Coremantle implements appropriate technical and organizational safeguards, including access controls, encryption, multi-factor authentication, secure network architecture, security monitoring, endpoint protection, vulnerability management, secure software development practices, employee awareness training, physical security controls, and backup and disaster recovery procedures.
+          Coremantle implements appropriate technical and organizational safeguards, including access controls, encryption, multi‑factor authentication, secure network architecture, security monitoring, endpoint protection, vulnerability management, secure software development practices, employee awareness training, physical security controls, and backup and disaster recovery procedures.
         </p>
       </LegalSection>
       <LegalSection n="11" title="Data Retention">
@@ -174,14 +174,14 @@ export default function PrivacyNotice() {
           Our services and website are not intended for individuals under the age of 18. We do not knowingly collect personal data from children without appropriate authorization where required by applicable law. If you believe a child has provided us with personal data, please contact us so we can delete it.
         </p>
       </LegalSection>
-      <LegalSection n="15" title="Third-Party Websites">
+      <LegalSection n="15" title="Third‑Party Websites">
         <p>
-          Our website may contain links to external websites. Coremantle is not responsible for the privacy practices or content of third-party websites, and we encourage you to review their privacy notices before providing personal data.
+          Our website may contain links to external websites. Coremantle is not responsible for the privacy practices or content of third‑party websites, and we encourage you to review their privacy notices before providing personal data.
         </p>
       </LegalSection>
       <LegalSection n="16" title="Data Breach Management">
         <p>
-          In the event of a personal data breach, Coremantle will investigate the incident, contain and remediate the issue, assess potential risks, notify affected individuals where required, notify regulators where legally required — including the Data Protection Board of India within the timelines prescribed under the DPDPA, and, where the GDPR applies, within 72 hours of becoming aware of the breach where feasible — and implement corrective actions.
+          In the event of a personal data breach, Coremantle will investigate the incident, contain and remediate the issue, assess potential risks, notify affected individuals where required, notify regulators where legally required, including the Data Protection Board of India within the timelines prescribed under the DPDPA and, where the GDPR applies, within 72 hours of becoming aware of the breach where feasible, and implement corrective actions.
         </p>
       </LegalSection>
       <LegalSection n="17" title="Contact Information">
