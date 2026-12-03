@@ -2,6 +2,7 @@ import PageShell from '@/components/layout/PageShell';
 import CtaBand from '@/components/sections/CtaBand';
 import Hero from '@/components/sections/Hero';
 import SectionIntro from '@/components/sections/SectionIntro';
+import ActionRow from '@/components/ui/ActionRow';
 import Button from '@/components/ui/Button';
 import Section from '@/components/ui/Section';
 import Wrap from '@/components/ui/Wrap';
@@ -21,6 +22,23 @@ const PITCH = {
   // careers mail goes straight to the inbox, not the contact dialog
   contactForm: false,
 };
+
+const OPEN_ROLES = [
+  {
+    team: 'Engineering',
+    type: 'Full time',
+    title: 'Full Stack Engineer',
+    body: 'Build the product surface and internal tooling that turn raw speech and text into model‑ready datasets, end to end.',
+    href: 'https://www.linkedin.com/jobs/view/4496927128/',
+  },
+  {
+    team: 'Community',
+    type: 'Full time',
+    title: 'Malayalam Transcriber',
+    body: 'Transcribe and QC native Malayalam speech - precision, nuance, and dialect awareness, at scale.',
+    href: 'https://www.linkedin.com/jobs/view/4494998542/',
+  },
+];
 
 const ROLES = [
   {
@@ -84,6 +102,37 @@ export default function CareersPage() {
       <Section>
         <Wrap>
           <SectionIntro
+            eyebrow="Open roles"
+            title={
+              <>
+                We&rsquo;re hiring, <em>right now.</em>
+              </>
+            }
+            titleProps={{ style: { fontSize: 'clamp(34px,4.4vw,60px)' } }}
+          />
+          <div className="openings">
+            {OPEN_ROLES.map(role => (
+              <article className="opening" data-reveal="" key={role.title}>
+                <div className="opening-meta">
+                  <span>{role.team}</span>
+                  <span className="opening-type">{role.type}</span>
+                </div>
+                <h3>{role.title}</h3>
+                <p>{role.body}</p>
+                <ActionRow>
+                  <Button href={role.href} target="_blank" rel="noopener">
+                    Apply now
+                  </Button>
+                </ActionRow>
+              </article>
+            ))}
+          </div>
+        </Wrap>
+      </Section>
+
+      <Section>
+        <Wrap>
+          <SectionIntro
             eyebrow="Where you fit"
             title={
               <>
@@ -94,7 +143,7 @@ export default function CareersPage() {
           />
           <div className="roles">
             {ROLES.map(role => (
-              <article className="role" data-reveal="" key={role.area}>
+              <article className="role" data-reveal="" key={role.title}>
                 <span>{role.area}</span>
                 <h3>{role.title}</h3>
                 <p>{role.body}</p>
