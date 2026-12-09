@@ -16,7 +16,7 @@ export const ORGANIZATION_JSON_LD = {
       '@type': 'Organization',
       '@id': `${SITE_URL}/#organization`,
       name: 'Coremantle',
-      legalName: 'Coremantle AI Private Limited',
+      legalName: 'Coremantle Private Limited',
       url: SITE_URL,
       logo: new URL(OG_IMAGE.url, SITE_URL).href,
       email: CONTACT_EMAIL,

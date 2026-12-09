@@ -96,6 +96,6 @@ export const pyramidLabels = (dash = '-') => [
     s: '-.08',
     n: '01',
     title: 'Raw data sourcing',
-    body: `100% of raw data sources are guaranteed to increase model performance ${dash} clear sourcing, filtration before ingestion, DPDP‑compliant consent.`,
+    body: `100% of raw data sources are guaranteed to increase model performance ${dash} clear sourcing, filtration before ingestion, Fully DPDP Compliant consent.`,
   },
 ];

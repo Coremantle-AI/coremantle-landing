@@ -24,7 +24,7 @@ export default function SiteFooter({ tagline, homeHref = '#top', privacyLink = f
         <div className="footer-meta text-muted font-mono font-medium text-[11px] leading-[1.7] text-right mobile:text-left">
           {CONTACT_EMAIL}
           <br />
-          DPDP‑ready · Data processed in India
+          Fully DPDP Compliant · Data processed in India
           <br />
           {privacyLink && (
             <>

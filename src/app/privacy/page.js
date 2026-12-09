@@ -6,7 +6,7 @@ import PrivacyNotice from '@/features/privacy/PrivacyNotice';
 export const metadata = pageMetadata({
   title: 'Privacy Notice | Coremantle',
   description:
-    'How Coremantle AI Private Limited collects, uses, stores, discloses, and protects personal data, under the DPDPA 2023 and the GDPR where relevant.',
+    'How Coremantle Private Limited collects, uses, stores, discloses, and protects personal data, under the DPDPA 2023 and the GDPR where relevant.',
   path: ROUTES.privacy,
 });
 
@@ -24,10 +24,7 @@ export default function PrivacyPage() {
     >
       <p className="legal-eyebrow">Legal</p>
       <h1>Privacy Notice</h1>
-      <p className="legal-org">Coremantle AI Private Limited</p>
-      <p className="legal-meta">
-        Version 1.0 &nbsp;·&nbsp; Effective Date: August 2026 &nbsp;·&nbsp; Last Reviewed: August 2026
-      </p>
+      <p className="legal-org">Coremantle Private Limited</p>
       <PrivacyNotice />
     </PageShell>
   );
